@@ -6,5 +6,8 @@ home.schwarzoldenburg.de {
 }
 
 cal.schwarzoldenburg.de {
+    @caldav path /.well-known/caldav /.well-known/carddav
+    redir @caldav /dav.php 308
+
     reverse_proxy baikal:80
 }
